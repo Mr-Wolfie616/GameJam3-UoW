@@ -26,6 +26,8 @@ public class ToyCollectionZone : MonoBehaviour
         totalToys = GameObject.FindGameObjectsWithTag("Toy").Length;
         Debug.Log("Toy Zone: found " + totalToys + " toys");
 
+        toysInZone.Clear();
+
         UpdateScore();
     }
 

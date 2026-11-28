@@ -115,7 +115,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectHold
   mouth: {fileID: 797421778261078293}
-  pickupRange: 0.5719816
+  pickupRange: 0.5
   pickupInput:
     m_Name: Pickup Input
     m_Type: 0
@@ -566,6 +566,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6104301037353159201}
     m_Modifications:
+    - target: {fileID: 3532278826122765128, guid: ce2ca87529d49824ab4a5381456ca9b1,
+        type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 13b10c5356df3fc469a4cf0094d8e7d5, type: 2}
     - target: {fileID: 3778608964459605960, guid: ce2ca87529d49824ab4a5381456ca9b1,
         type: 3}
       propertyPath: m_Name

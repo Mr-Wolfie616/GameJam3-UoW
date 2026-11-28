@@ -60,8 +60,10 @@ public class PlayerHealth : MonoBehaviour
     {
         if (spawnPoint == null) return;
 
-        transform.position = spawnPoint.position;
-        transform.rotation = spawnPoint.rotation;
+        var pc = GetComponent<CharacterController>();
+        pc.enabled = false; 
+        transform.SetPositionAndRotation(spawnPoint.position, spawnPoint.rotation);
+        pc.enabled = true;
     }
 
     public void MakeWet()
