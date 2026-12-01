@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Toy
   - Coin
+  - Ceiling
   layers:
   - Default
   - TransparentFX

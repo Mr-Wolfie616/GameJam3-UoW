@@ -90,4 +90,14 @@ public class ObjectFloat : MonoBehaviour
             }
         }
     }
+
+
+
+    // hi jack here, this is just to check if the object has hit the ceiling. when it has it
+    // will remove the objectfloat script and hence stop floating up through the floor
+    void OnCollisionEnter(Collision collision)
+    {
+        Debug.Log(collision);
+        if (collision.gameObject.CompareTag("Ceiling")) Destroy(this);
+    }
 }
