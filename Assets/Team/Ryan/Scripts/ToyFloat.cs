@@ -47,6 +47,22 @@ public class ToyFloat : MonoBehaviour
         float bob = Mathf.Sin((Time.time + bobOffset) * bobSpeed) * bobAmount;
         float surface = waterRise.waterLevel + bob;
 
+
+        
+
+        // hi, jack here I'm just gonna add a teenie tiny script to help the toy not get stuck in
+        // objects, sorry if this breaks anything you can remove everything below this, sorry sorry!
+        Ray objCollisionRay = new Ray(transform.position, Vector3.down);
+        RaycastHit hit;
+        if(Physics.Raycast(objCollisionRay.origin, objCollisionRay.direction, out hit, 0.05f))
+        {
+            if(hit.collider.gameObject != gameObject) rb.AddForce(Vector3.up, ForceMode.Impulse);
+        }
+        // hi, this is jack again, this is the end of the script, sorry again, hi!
+
+
+
+
         // still above the water, so let gravity do its thing
         if (transform.position.y > surface)
         {
